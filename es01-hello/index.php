@@ -19,8 +19,8 @@
  */
 
 // TODO 1
-$name = "Christian"
-$course = "Tecnologie Sistemi Informatici"
+$name = "Christian";
+$course = "Tecnologie Sistemi Informatici";
 
 ?>
 <!DOCTYPE html>
