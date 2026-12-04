@@ -35,8 +35,8 @@ $course = "Tecnologie Sistemi Informatici"
     <main>
         <p class="eyebrow">Esercizio 01</p>
         <h1><?= echo "Ciao " . "$name!"; ?></h1>
-        <p><?= "Benvenuto nel corso di $course!"?></p>
-        <p class="muted"><?= "Oggi è il " . date("d/m/Y") ?></p>
+        <p><?= "Benvenuto nel corso di $course!"; ?></p>
+        <p class="muted"><?= "Oggi è il " . date("d/m/Y"); ?></p>
 
         <!-- Esempio già pronto: echo stampa il risultato di una funzione -->
         <p class="muted">Pagina generata da PHP <?php echo phpversion(); ?></p>
